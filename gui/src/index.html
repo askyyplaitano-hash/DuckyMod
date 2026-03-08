@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuckyMod Editor 🦆</title>
+    <meta name="description" content="DuckyMod - A yellow duck themed Scratch mod">
+    <meta name="theme-color" content="#FFD700">
+
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦆</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Base reset */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body, #app {
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Nunito', 'Segoe UI', Arial, sans-serif;
+        }
+        body { background: #FFFDE7; }
+
+        /* Loading screen */
+        #loading {
+            position: fixed;
+            inset: 0;
+            background: #FFFDE7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.3s;
+        }
+        #loading.hidden { opacity: 0; pointer-events: none; }
+        .loading-duck {
+            font-size: 80px;
+            animation: bounce 0.6s ease-in-out infinite alternate;
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to   { transform: translateY(-20px); }
+        }
+        .loading-bar-container {
+            width: 240px;
+            height: 8px;
+            background: #FFE082;
+            border-radius: 4px;
+            margin-top: 24px;
+            overflow: hidden;
+        }
+        .loading-bar {
+            height: 100%;
+            background: #FFD700;
+            border-radius: 4px;
+            animation: load 1.5s ease-in-out infinite;
+        }
+        @keyframes load {
+            0%   { width: 0%; margin-left: 0%; }
+            50%  { width: 70%; margin-left: 15%; }
+            100% { width: 0%; margin-left: 100%; }
+        }
+        .loading-text {
+            margin-top: 12px;
+            color: #888;
+            font-size: 14px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Loading screen -->
+<div id="loading">
+    <div class="loading-duck">🦆</div>
+    <div style="font-size: 28px; font-weight: 900; color: #333; margin-top: 12px;">DuckyMod</div>
+    <div class="loading-bar-container">
+        <div class="loading-bar"></div>
+    </div>
+    <div class="loading-text">Loading the editor...</div>
+</div>
+
+<!-- React app mounts here -->
+<div id="app"></div>
+
+<!-- Hide loading after app loads -->
+<script>
+    window.addEventListener('load', () => {
+        setTimeout(() => {
+            const el = document.getElementById('loading');
+            if (el) {
+                el.classList.add('hidden');
+                setTimeout(() => el.remove(), 350);
+            }
+        }, 800);
+    });
+</script>
+
+</body>
+</html>

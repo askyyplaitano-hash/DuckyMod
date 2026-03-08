@@ -1,0 +1,68 @@
+/* DuckyMod Theme - Yellow Duck Colors */
+:root {
+    /* === PRIMARY PALETTE === */
+    --duckymod-primary:          #FFD700;  /* Golden Yellow */
+    --duckymod-primary-dark:     #FFA500;  /* Orange */
+    --duckymod-primary-darker:   #FF8C00;  /* Dark Orange */
+    --duckymod-primary-light:    #FFF176;  /* Light Yellow */
+    --duckymod-primary-lighter:  #FFFDE7;  /* Very Light Yellow */
+
+    /* === SECONDARY PALETTE === */
+    --duckymod-secondary:        #FF6F00;  /* Amber Dark */
+    --duckymod-secondary-dark:   #E65100;  /* Deep Orange */
+
+    /* === UI COLORS === */
+    --duckymod-menu-bar-bg:      #FFD700;
+    --duckymod-menu-bar-text:    #333333;
+    --duckymod-menu-bar-hover:   #FFA500;
+
+    --duckymod-stage-bg:         #FFFFFF;
+    --duckymod-editor-bg:        #F5F5F5;
+
+    --duckymod-block-primary:    #FFD700;
+    --duckymod-block-secondary:  #FFA500;
+    --duckymod-block-tertiary:   #FF8C00;
+
+    /* === BUTTONS === */
+    --duckymod-btn-primary-bg:   #FFD700;
+    --duckymod-btn-primary-text: #333333;
+    --duckymod-btn-primary-hover:#FFA500;
+
+    --duckymod-btn-danger-bg:    #F44336;
+    --duckymod-btn-danger-text:  #FFFFFF;
+
+    /* === CATEGORY COLORS (Blocks) === */
+    --duckymod-cat-motion:       #4C97FF;
+    --duckymod-cat-looks:        #9966FF;
+    --duckymod-cat-sound:        #CF63CF;
+    --duckymod-cat-events:       #FFD700;  /* Yellow for events - DuckyMod style */
+    --duckymod-cat-control:      #FFAB19;
+    --duckymod-cat-sensing:      #5CB1D6;
+    --duckymod-cat-operators:    #59C059;
+    --duckymod-cat-variables:    #FF8C1A;
+    --duckymod-cat-lists:        #FF661A;
+    --duckymod-cat-custom:       #FF6680;
+    --duckymod-cat-extensions:   #0FBD8C;
+    --duckymod-cat-duckymod:     #FFD700;  /* DuckyMod special category */
+
+    /* === SHADOWS === */
+    --duckymod-shadow-sm:        0 1px 4px rgba(255,215,0,0.3);
+    --duckymod-shadow-md:        0 2px 8px rgba(255,215,0,0.5);
+    --duckymod-shadow-lg:        0 4px 16px rgba(255,165,0,0.4);
+
+    /* === BORDERS === */
+    --duckymod-border-radius:    8px;
+    --duckymod-border-color:     #FFD700;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #FFFDE7; }
+::-webkit-scrollbar-thumb { background: #FFD700; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #FFA500; }
+
+/* Selection */
+::selection {
+    background: #FFD700;
+    color: #333333;
+}

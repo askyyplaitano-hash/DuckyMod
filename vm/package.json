@@ -1,0 +1,32 @@
+{
+  "name": "duckymod-vm",
+  "version": "1.0.0",
+  "description": "DuckyMod Virtual Machine - fork of PenguinMod-Vm",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "webpack --config webpack.config.js",
+    "test": "jest",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "event-emitter": "^0.3.5",
+    "html-entities": "^2.3.2",
+    "immutable": "^3.8.2",
+    "jszip": "^3.7.1",
+    "minilog": "^3.1.0",
+    "scratch-parser": "latest",
+    "xml-escape": "^1.1.0",
+    "xmldom": "^0.6.0",
+    "xpath": "^0.0.32"
+  },
+  "devDependencies": {
+    "webpack": "^5.64.4",
+    "webpack-cli": "^4.9.1",
+    "@babel/core": "^7.16.0",
+    "@babel/preset-env": "^7.16.0",
+    "babel-loader": "^8.2.3",
+    "jest": "^27.3.1"
+  },
+  "author": "DuckyMod Team",
+  "license": "BSD-3-Clause"
+}

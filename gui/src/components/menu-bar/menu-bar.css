@@ -1,0 +1,135 @@
+/* DuckyMod MenuBar Styles */
+
+.menuBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #FFD700;
+    height: 48px;
+    padding: 0 12px;
+    box-shadow: 0 2px 8px rgba(255, 165, 0, 0.5);
+    user-select: none;
+    z-index: 100;
+    position: relative;
+}
+
+.logoSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 16px;
+    flex-shrink: 0;
+}
+
+.brandName {
+    font-size: 20px;
+    font-weight: 800;
+    color: #333333;
+    letter-spacing: -0.5px;
+    font-family: 'Nunito', 'Helvetica Neue', sans-serif;
+}
+
+.brandName span {
+    color: #FF8C00;
+}
+
+.navSection {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 4px;
+}
+
+.menuGroup {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-right: 8px;
+}
+
+.menuItem {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    color: #333333;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 10px;
+    transition: background 0.15s ease;
+    white-space: nowrap;
+}
+
+.menuItem:hover {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+.menuItem:active {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.projectTitle {
+    background: rgba(255, 255, 255, 0.7);
+    border: 2px solid rgba(255, 165, 0, 0.6);
+    border-radius: 8px;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    height: 32px;
+    padding: 0 12px;
+    text-align: center;
+    min-width: 180px;
+    max-width: 280px;
+    transition: border-color 0.2s, background 0.2s;
+    outline: none;
+}
+
+.projectTitle:focus {
+    background: rgba(255, 255, 255, 0.95);
+    border-color: #FF8C00;
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.4);
+}
+
+.rightSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.shareButton {
+    background-color: #FF8C00;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 16px;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.shareButton:hover {
+    background-color: #E65100;
+    transform: translateY(-1px);
+}
+
+.shareButton:active {
+    transform: translateY(0);
+}
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.username {
+    background: rgba(0,0,0,0.1);
+    border-radius: 20px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+}
